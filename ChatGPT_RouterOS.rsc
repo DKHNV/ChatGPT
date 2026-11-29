@@ -2,6 +2,8 @@
 
 add list=chatgpt address=3.164.68.0/24 comment=chatgpt
 add list=chatgpt address=3.174.113.0/24 comment=chatgpt
+add list=chatgpt address=3.219.201.0/24 comment=chatgpt
+add list=chatgpt address=3.229.62.0/24 comment=chatgpt
 add list=chatgpt address=3.248.123.0/24 comment=chatgpt
 add list=chatgpt address=4.190.157.0/24 comment=chatgpt
 add list=chatgpt address=4.190.201.0/24 comment=chatgpt
@@ -23,8 +25,6 @@ add list=chatgpt address=4.227.9.0/24 comment=chatgpt
 add list=chatgpt address=4.228.99.0/24 comment=chatgpt
 add list=chatgpt address=4.242.230.0/24 comment=chatgpt
 add list=chatgpt address=4.255.242.0/24 comment=chatgpt
-add list=chatgpt address=8.6.112.0/24 comment=chatgpt
-add list=chatgpt address=8.47.69.0/24 comment=chatgpt
 add list=chatgpt address=9.160.161.0/24 comment=chatgpt
 add list=chatgpt address=9.160.164.0/24 comment=chatgpt
 add list=chatgpt address=9.160.167.0/24 comment=chatgpt
@@ -80,7 +80,6 @@ add list=chatgpt address=34.36.104.0/24 comment=chatgpt
 add list=chatgpt address=34.36.214.0/24 comment=chatgpt
 add list=chatgpt address=34.54.22.0/24 comment=chatgpt
 add list=chatgpt address=34.120.180.0/24 comment=chatgpt
-add list=chatgpt address=34.196.51.0/24 comment=chatgpt
 add list=chatgpt address=40.38.48.0/24 comment=chatgpt
 add list=chatgpt address=40.38.121.0/24 comment=chatgpt
 add list=chatgpt address=48.218.32.0/24 comment=chatgpt
@@ -101,8 +100,6 @@ add list=chatgpt address=52.213.47.0/24 comment=chatgpt
 add list=chatgpt address=52.225.231.0/24 comment=chatgpt
 add list=chatgpt address=52.234.28.0/24 comment=chatgpt
 add list=chatgpt address=52.248.65.0/24 comment=chatgpt
-add list=chatgpt address=54.84.193.0/24 comment=chatgpt
-add list=chatgpt address=54.144.86.0/24 comment=chatgpt
 add list=chatgpt address=54.242.86.0/24 comment=chatgpt
 add list=chatgpt address=57.154.42.0/24 comment=chatgpt
 add list=chatgpt address=64.239.109.0/24 comment=chatgpt
@@ -164,4 +161,5 @@ add list=chatgpt address=172.204.24.0/24 comment=chatgpt
 add list=chatgpt address=172.214.151.0/24 comment=chatgpt
 add list=chatgpt address=172.215.208.0/24 comment=chatgpt
 add list=chatgpt address=184.105.99.0/24 comment=chatgpt
+add list=chatgpt address=184.192.107.0/24 comment=chatgpt
 add list=chatgpt address=185.199.108.0/22 comment=chatgpt
