@@ -218,6 +218,7 @@ oaistatic.com
 oaistatsig.com
 observability-webhook.api.openai.com
 ogimg.chatgpt.com
+omix-gerrit-lfs.juno.openai.com
 openai-projects.forum.openai.com
 openai-team.forum.openai.com
 openai.com

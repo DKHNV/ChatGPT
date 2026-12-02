@@ -1,2 +1,5 @@
+feed-uploads-staging.oaiusercontent.com
+feed-uploads.oaiusercontent.com
+staging.orca.oaistatsig.com
 up1.oaiusercontent.com
 up2.oaiusercontent.com
