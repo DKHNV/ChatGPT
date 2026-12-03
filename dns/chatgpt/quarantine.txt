@@ -1,5 +1,4 @@
 artifacts.juno.openai.com
-codex-portals.gateway.oci-0.api.openai.com
 eastus2.privatelink.api.openai.com
 oai-gke-us-central1.api.oaistatsig.com
 scim.openai.com

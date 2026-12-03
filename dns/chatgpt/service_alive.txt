@@ -162,6 +162,8 @@ external.auth.openai.com
 feather.openai.com
 fedelm-quetzal.fde.openai.com
 fedelm.fde.openai.com
+feed-uploads-staging.oaiusercontent.com
+feed-uploads.oaiusercontent.com
 files.openai.com
 forum.openai.com
 foundry.openai.com
@@ -262,6 +264,7 @@ spinningup.openai.com
 staging.api.oaistatsig.com
 staging.console.oaistatsig.com
 staging.dagster.oaistatsig.com
+staging.orca.oaistatsig.com
 staging.reader.dagster.oaistatsig.com
 staging.reader.spark8s.oaistatsig.com
 staging.spark8s.oaistatsig.com
