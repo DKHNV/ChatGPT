@@ -11,7 +11,7 @@
       "last_external_at": "2026-12-03T19:14:09Z",
       "last_observed": "2026-12-03T19:19:10Z",
       "observation_count": 12069,
-      "presence_cycles": 26451,
+      "presence_cycles": 26522,
       "reactivation_count": 13,
       "seen_dates": [
         "2026-08-29",
@@ -347,7 +347,7 @@
       "last_external_at": "2026-12-02T17:25:39Z",
       "last_observed": "2026-12-02T17:28:55Z",
       "observation_count": 66,
-      "presence_cycles": 18780,
+      "presence_cycles": 18851,
       "reactivation_count": 33,
       "seen_dates": [
         "2026-08-30",
@@ -405,7 +405,7 @@
       "last_external_at": "2026-12-02T16:32:36Z",
       "last_observed": "2026-12-02T16:33:00Z",
       "observation_count": 96,
-      "presence_cycles": 26315,
+      "presence_cycles": 26386,
       "reactivation_count": 18,
       "seen_dates": [
         "2026-08-29",
@@ -474,7 +474,7 @@
       "last_external_at": "2026-12-03T19:09:15Z",
       "last_observed": "2026-12-03T19:14:08Z",
       "observation_count": 814,
-      "presence_cycles": 12892,
+      "presence_cycles": 12963,
       "reactivation_count": 6,
       "seen_dates": [
         "2026-09-30",
@@ -537,7 +537,7 @@
       "last_external_at": "2026-12-03T18:45:06Z",
       "last_observed": "2026-12-03T18:48:50Z",
       "observation_count": 988,
-      "presence_cycles": 17314,
+      "presence_cycles": 17385,
       "reactivation_count": 9,
       "seen_dates": [
         "2026-09-30",
@@ -757,7 +757,7 @@
       "last_external_at": "2026-12-02T23:19:28Z",
       "last_observed": "2026-12-02T23:20:50Z",
       "observation_count": 97,
-      "presence_cycles": 9658,
+      "presence_cycles": 9729,
       "reactivation_count": 21,
       "seen_dates": [
         "2026-09-26",
@@ -829,7 +829,7 @@
       "last_external_at": "2026-12-03T19:14:09Z",
       "last_observed": "2026-12-03T19:19:10Z",
       "observation_count": 6324,
-      "presence_cycles": 26307,
+      "presence_cycles": 26378,
       "reactivation_count": 18,
       "seen_dates": [
         "2026-08-29",
@@ -1003,7 +1003,7 @@
       "last_external_at": "2026-12-03T18:45:51Z",
       "last_observed": "2026-12-03T18:48:50Z",
       "observation_count": 6205,
-      "presence_cycles": 26439,
+      "presence_cycles": 26510,
       "reactivation_count": 14,
       "seen_dates": [
         "2026-08-29",
@@ -1108,8 +1108,8 @@
       "suffix": "chatgpt.com"
     }
   ],
-  "content_hash": "32b946456cc8b3df72a251684b5e2c12d7591dd32517eeeab90ad9474381ec69",
-  "generated_at": "2026-12-03T21:57:00Z",
+  "content_hash": "1b3e341690104073105f126a60fbbbe6de760f1cc9027e832c41272d83d6b585",
+  "generated_at": "2026-12-04T03:59:50Z",
   "hash_algorithm": "sha256",
   "history_scope": "since_analytics_start",
   "observer_id": "76e41c45-c36a-471f-9aa1-7db362959514",
