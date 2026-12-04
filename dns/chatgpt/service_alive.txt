@@ -226,6 +226,7 @@ openai-team.forum.openai.com
 openai.com
 openhouse.api.openai.com
 operator.chatgpt.com
+orca.oaistatsig.com
 orderform.openai.com
 papaya.fde.openai.com
 partnernetwork.openai.com
