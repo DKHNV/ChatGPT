@@ -1,7 +1,7 @@
 {
   "candidates": {
     "0195f67eaef2445a3cd2ec6a068d2934f4379961b0058b4502eb3e56a04c1806": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 28,
@@ -23,10 +23,10 @@
       "version": 1
     },
     "0809d7548870f731c2b21917ee67996aa4362798263bb8b3398661523894b54f": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "observe_only",
       "evidence": {
-        "active_cycles": 243,
+        "active_cycles": 244,
         "current_presence": true,
         "current_routing_status": "expired",
         "exact_dns_present": true,
@@ -35,7 +35,7 @@
         "observation_count": 98,
         "policy_excluded": false,
         "policy_rule": null,
-        "presence_cycles": 26806,
+        "presence_cycles": 26947,
         "reactivation_count": 18,
         "seen_days": 53
       },
@@ -45,19 +45,19 @@
       "version": 1
     },
     "23d3247a3f0d61918bd82b18b6abc43b312eef25be12b15bf91584b50004161d": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "observe_only",
       "evidence": {
-        "active_cycles": 3081,
+        "active_cycles": 3102,
         "current_presence": true,
-        "current_routing_status": "active",
+        "current_routing_status": "expired",
         "exact_dns_present": true,
         "exact_dns_status": "active",
         "feed_present": true,
-        "observation_count": 6316,
+        "observation_count": 6337,
         "policy_excluded": false,
         "policy_rule": null,
-        "presence_cycles": 26930,
+        "presence_cycles": 27071,
         "reactivation_count": 14,
         "seen_days": 99
       },
@@ -67,7 +67,7 @@
       "version": 1
     },
     "30b7c19f9dc0baea4c9616457f19ac2709b4966985a214b3a62f1160d043ba32": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "candidate",
       "eligibility": {
         "criteria": {
@@ -114,7 +114,7 @@
         "evidence": {
           "additional_observation_count": 1,
           "additional_seen_days": 1,
-          "candidate_age_hours": 1540.028519,
+          "candidate_age_hours": 1551.227034,
           "feed_present": true,
           "observation_count": 4,
           "seen_days": 3
@@ -130,7 +130,7 @@
       "version": 1
     },
     "393b7cb96c26dbe69ccf097ca3d21cb99da1fbac44984d8ae82012628aca2f30": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "candidate",
       "eligibility": {
         "criteria": {
@@ -141,26 +141,26 @@
         "decision": "candidate",
         "evidence": {
           "feed_present": true,
-          "observation_count": 1005,
-          "seen_days": 67
+          "observation_count": 1007,
+          "seen_days": 68
         },
         "mode": "shadow",
         "reason": "candidate_retained",
         "version": 1
       },
       "evidence": {
-        "active_cycles": 509,
+        "active_cycles": 511,
         "current_presence": true,
         "current_routing_status": "expired",
         "exact_dns_present": false,
         "exact_dns_status": null,
         "feed_present": true,
-        "observation_count": 1005,
+        "observation_count": 1007,
         "policy_excluded": false,
         "policy_rule": null,
-        "presence_cycles": 17805,
+        "presence_cycles": 17946,
         "reactivation_count": 9,
-        "seen_days": 67
+        "seen_days": 68
       },
       "maturity": {
         "baseline": {
@@ -175,12 +175,12 @@
           "min_candidate_age_hours": 24.0
         },
         "evidence": {
-          "additional_observation_count": 995,
-          "additional_seen_days": 65,
-          "candidate_age_hours": 1569.045185,
+          "additional_observation_count": 997,
+          "additional_seen_days": 66,
+          "candidate_age_hours": 1580.2437,
           "feed_present": true,
-          "observation_count": 1005,
-          "seen_days": 67
+          "observation_count": 1007,
+          "seen_days": 68
         },
         "mode": "shadow",
         "reason": "candidate_maturity_ready_retained",
@@ -193,7 +193,7 @@
       "version": 1
     },
     "3963e5347f60d58342b0b9c30f1cc7dd3cc8e8c12994e6cc5f7778f83ce5ab9d": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 30,
@@ -215,7 +215,7 @@
       "version": 1
     },
     "3ec2876b8dc06d9394609e3ec32cdfdb024a6817a4d84af287ad9ac20271420e": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "candidate",
       "eligibility": {
         "criteria": {
@@ -226,7 +226,7 @@
         "decision": "candidate",
         "evidence": {
           "feed_present": true,
-          "observation_count": 6417,
+          "observation_count": 6439,
           "seen_days": 99
         },
         "mode": "shadow",
@@ -234,16 +234,16 @@
         "version": 1
       },
       "evidence": {
-        "active_cycles": 2585,
+        "active_cycles": 2603,
         "current_presence": true,
-        "current_routing_status": "grace",
+        "current_routing_status": "expired",
         "exact_dns_present": false,
         "exact_dns_status": null,
         "feed_present": true,
-        "observation_count": 6417,
+        "observation_count": 6439,
         "policy_excluded": false,
         "policy_rule": null,
-        "presence_cycles": 26796,
+        "presence_cycles": 26937,
         "reactivation_count": 19,
         "seen_days": 99
       },
@@ -260,11 +260,11 @@
           "min_candidate_age_hours": 24.0
         },
         "evidence": {
-          "additional_observation_count": 6146,
+          "additional_observation_count": 6168,
           "additional_seen_days": 94,
-          "candidate_age_hours": 2261.929352,
+          "candidate_age_hours": 2273.127867,
           "feed_present": true,
-          "observation_count": 6417,
+          "observation_count": 6439,
           "seen_days": 99
         },
         "mode": "shadow",
@@ -278,7 +278,7 @@
       "version": 1
     },
     "5988d6e201b40941d6937be342ea6887fb7d8e76a8942019d7b68cb05d2c7e0d": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "candidate",
       "eligibility": {
         "criteria": {
@@ -289,7 +289,7 @@
         "decision": "candidate",
         "evidence": {
           "feed_present": true,
-          "observation_count": 12276,
+          "observation_count": 12318,
           "seen_days": 99
         },
         "mode": "shadow",
@@ -297,16 +297,16 @@
         "version": 1
       },
       "evidence": {
-        "active_cycles": 6825,
+        "active_cycles": 6864,
         "current_presence": true,
-        "current_routing_status": "active",
+        "current_routing_status": "expired",
         "exact_dns_present": false,
         "exact_dns_status": null,
         "feed_present": true,
-        "observation_count": 12276,
+        "observation_count": 12318,
         "policy_excluded": false,
         "policy_rule": null,
-        "presence_cycles": 26942,
+        "presence_cycles": 27083,
         "reactivation_count": 13,
         "seen_days": 99
       },
@@ -323,11 +323,11 @@
           "min_candidate_age_hours": 24.0
         },
         "evidence": {
-          "additional_observation_count": 11743,
+          "additional_observation_count": 11785,
           "additional_seen_days": 94,
-          "candidate_age_hours": 2261.929352,
+          "candidate_age_hours": 2273.127867,
           "feed_present": true,
-          "observation_count": 12276,
+          "observation_count": 12318,
           "seen_days": 99
         },
         "mode": "shadow",
@@ -341,7 +341,7 @@
       "version": 1
     },
     "5f64ab7ba98c878f6d47593386c1139631c64d232be87dd64438fc6b44fa3a78": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "candidate",
       "eligibility": {
         "criteria": {
@@ -352,7 +352,7 @@
         "decision": "candidate",
         "evidence": {
           "feed_present": true,
-          "observation_count": 831,
+          "observation_count": 833,
           "seen_days": 47
         },
         "mode": "shadow",
@@ -360,16 +360,16 @@
         "version": 1
       },
       "evidence": {
-        "active_cycles": 517,
+        "active_cycles": 521,
         "current_presence": true,
         "current_routing_status": "expired",
         "exact_dns_present": false,
         "exact_dns_status": null,
         "feed_present": true,
-        "observation_count": 831,
+        "observation_count": 833,
         "policy_excluded": false,
         "policy_rule": null,
-        "presence_cycles": 13383,
+        "presence_cycles": 13524,
         "reactivation_count": 6,
         "seen_days": 47
       },
@@ -386,11 +386,11 @@
           "min_candidate_age_hours": 24.0
         },
         "evidence": {
-          "additional_observation_count": 750,
+          "additional_observation_count": 752,
           "additional_seen_days": 45,
-          "candidate_age_hours": 1569.045185,
+          "candidate_age_hours": 1580.2437,
           "feed_present": true,
-          "observation_count": 831,
+          "observation_count": 833,
           "seen_days": 47
         },
         "mode": "shadow",
@@ -404,7 +404,7 @@
       "version": 1
     },
     "6396db2e756d74a9fc5cf963c2d76982afd19acc48f7f5549dc616b0ce689974": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 54,
@@ -426,7 +426,7 @@
       "version": 1
     },
     "827766a40c4c1e77d7e776c8c2ecead5821596a93f030dc662f5f3f34760583a": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 4,
@@ -448,7 +448,7 @@
       "version": 1
     },
     "8617a405c87d0710588198b2e1685ae7fddedac5e5b030654959e121e113c7b4": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 26,
@@ -470,7 +470,7 @@
       "version": 1
     },
     "8a4bbc94e18ef3bdb9f6cb9cd4333ec951f43586a565b3c3b17531077b9f18fc": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "observed",
       "eligibility": {
         "criteria": {
@@ -508,7 +508,7 @@
       "version": 1
     },
     "9c0ac83c0be00021658bd6085229a4b2fa4d9951ece4713756c286c35c33651a": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "candidate",
       "eligibility": {
         "criteria": {
@@ -555,7 +555,7 @@
         "evidence": {
           "additional_observation_count": 0,
           "additional_seen_days": 0,
-          "candidate_age_hours": 1540.028519,
+          "candidate_age_hours": 1551.227034,
           "feed_present": true,
           "observation_count": 3,
           "seen_days": 2
@@ -571,7 +571,7 @@
       "version": 1
     },
     "9d21e6befdca7334e3dfe7289e3fd517ff2a7b9a42a942d573c15bf630ab9277": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 2,
@@ -593,7 +593,7 @@
       "version": 1
     },
     "a95485a2f0617371e215691552d46a58a60582aea11210d42b83d8108fd39834": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "candidate",
       "eligibility": {
         "criteria": {
@@ -640,7 +640,7 @@
         "evidence": {
           "additional_observation_count": 22,
           "additional_seen_days": 14,
-          "candidate_age_hours": 2261.929352,
+          "candidate_age_hours": 2273.127867,
           "feed_present": true,
           "observation_count": 25,
           "seen_days": 16
@@ -656,7 +656,7 @@
       "version": 1
     },
     "bcbe3e68972c8e6863e7c54005fbe4be2d26b8141e86c89d159fca2b4f2100bd": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 252,
@@ -678,7 +678,7 @@
       "version": 1
     },
     "c6cf6fa6870d4591b85fab089de3395b550dcb3a86f685252ec9701701acbd63": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "candidate",
       "eligibility": {
         "criteria": {
@@ -725,7 +725,7 @@
         "evidence": {
           "additional_observation_count": 16,
           "additional_seen_days": 7,
-          "candidate_age_hours": 2261.929352,
+          "candidate_age_hours": 2273.127867,
           "feed_present": true,
           "observation_count": 23,
           "seen_days": 10
@@ -741,7 +741,7 @@
       "version": 1
     },
     "c9623c8d91835ac183f5426ed2c70ee4ee0424bdfed6918541b97b43a895a301": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 4,
@@ -763,7 +763,7 @@
       "version": 1
     },
     "cd6c7e2bdbee2da730da7c5c58341917aeae3a27977193f84a17151ccab03625": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "candidate",
       "eligibility": {
         "criteria": {
@@ -810,7 +810,7 @@
         "evidence": {
           "additional_observation_count": 0,
           "additional_seen_days": 0,
-          "candidate_age_hours": 113.847407,
+          "candidate_age_hours": 125.045923,
           "feed_present": true,
           "observation_count": 3,
           "seen_days": 2
@@ -826,7 +826,7 @@
       "version": 1
     },
     "d840668652832f0693dcc6aab8c225a71274e265d2b04a3bb7258aee74ea6608": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "candidate",
       "eligibility": {
         "criteria": {
@@ -854,7 +854,7 @@
         "observation_count": 68,
         "policy_excluded": false,
         "policy_rule": null,
-        "presence_cycles": 19245,
+        "presence_cycles": 19386,
         "reactivation_count": 35,
         "seen_days": 42
       },
@@ -873,7 +873,7 @@
         "evidence": {
           "additional_observation_count": 65,
           "additional_seen_days": 40,
-          "candidate_age_hours": 2261.929352,
+          "candidate_age_hours": 2273.127867,
           "feed_present": true,
           "observation_count": 68,
           "seen_days": 42
@@ -889,7 +889,7 @@
       "version": 1
     },
     "ee6f57d0a5705505fa1d7d0d053b18216f9468e44ea70adf0e549632a7897f9d": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 4,
@@ -911,7 +911,7 @@
       "version": 1
     },
     "f2d5d1418dffa27b36112db5f2f74260f4c628d2d4acf640dc6e51cd536eb05f": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 158,
@@ -923,7 +923,7 @@
         "observation_count": 98,
         "policy_excluded": false,
         "policy_rule": null,
-        "presence_cycles": 10013,
+        "presence_cycles": 10154,
         "reactivation_count": 22,
         "seen_days": 33
       },
@@ -933,7 +933,7 @@
       "version": 1
     },
     "f85b8941dfa93fd5cfa3f036debeef2996dc90e74f773ce9b60bd92aa1c934bd": {
-      "classified_at": "2026-12-05T20:48:24Z",
+      "classified_at": "2026-12-06T08:00:19Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 95,
@@ -955,7 +955,7 @@
       "version": 1
     }
   },
-  "classified_at": "2026-12-05T20:48:24Z",
+  "classified_at": "2026-12-06T08:00:19Z",
   "counts": {
     "candidate": 10,
     "observe_only": 13,
@@ -964,8 +964,8 @@
   },
   "mode": "shadow",
   "service": "chatgpt",
-  "source_content_hash": "59261ae7af0f2142483a95074e368c1144c9c8480abf67092cdeab2d6a0ed14d",
-  "source_generated_at": "2026-12-05T15:56:00Z",
-  "source_last_intake_at": "2026-12-05T20:48:24Z",
+  "source_content_hash": "4ea855f035b7d5f94cd9eade07196b0fc76c0b05ae37841357d46c90a43e6d1b",
+  "source_generated_at": "2026-12-06T03:56:40Z",
+  "source_last_intake_at": "2026-12-06T08:00:19Z",
   "version": 1
 }
