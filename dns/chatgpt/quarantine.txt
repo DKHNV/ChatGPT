@@ -4,5 +4,4 @@ fde.openai.com
 oai-gke-us-central1.api.oaistatsig.com
 scim.openai.com
 spaincentral.privatelink.api.openai.com
-webhook-router.api.openai.com
 westus.privatelink.api.openai.com
