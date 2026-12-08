@@ -1,5 +1,3 @@
 at.openai.com
 first-light.openai.com
 sites.openai.com
-up1.oaiusercontent.com
-up2.oaiusercontent.com

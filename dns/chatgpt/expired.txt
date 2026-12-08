@@ -12,6 +12,7 @@ preview.prism.openai.com
 production.openai.com
 scorpius.openai.com
 southcentralus.privatelink.api.openai.com
+spaincentral.privatelink.api.openai.com
 staging.openai.com
 stat-867-canary.latest.oaistatsig.com
 stat-867-canary.prod.oaistatsig.com

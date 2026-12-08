@@ -3,5 +3,6 @@ eastus2.privatelink.api.openai.com
 fde.openai.com
 oai-gke-us-central1.api.oaistatsig.com
 scim.openai.com
-spaincentral.privatelink.api.openai.com
+up1.oaiusercontent.com
+up2.oaiusercontent.com
 westus.privatelink.api.openai.com
