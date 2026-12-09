@@ -179,6 +179,7 @@ guardrails.openai.com
 guava.fde.openai.com
 hooks-staging.chatgpt.com
 images.openai.com
+integrityline.openai.com
 intern.oaistatsig.com
 ios.chat.openai.com
 it-agent-ingress.api.openai.com
