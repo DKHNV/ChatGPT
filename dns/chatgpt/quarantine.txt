@@ -1,6 +1,8 @@
 artifacts.juno.openai.com
+at.openai.com
 eastus2.privatelink.api.openai.com
 fde.openai.com
+first-light.openai.com
 oai-gke-us-central1.api.oaistatsig.com
 scim.openai.com
 up1.oaiusercontent.com
