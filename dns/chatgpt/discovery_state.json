@@ -4,30 +4,30 @@
       "chatgpt.com": {
         "after": 18844217000,
         "caught_up": true,
-        "last_poll": "2026-12-11T15:37:35Z"
+        "last_poll": "2026-12-12T09:51:50Z"
       },
       "oaistatic.com": {
-        "after": 18404032997,
-        "caught_up": true,
-        "last_poll": "2026-12-11T15:37:35Z"
+        "after": 18970407838,
+        "caught_up": false,
+        "last_poll": "2026-12-12T09:51:50Z"
       },
       "oaistatsig.com": {
         "after": 18938137169,
         "caught_up": true,
-        "last_poll": "2026-12-11T15:37:35Z"
+        "last_poll": "2026-12-12T09:51:50Z"
       },
       "oaiusercontent.com": {
         "after": 18767305074,
         "caught_up": true,
-        "last_poll": "2026-12-11T15:37:35Z"
+        "last_poll": "2026-12-12T09:51:50Z"
       },
       "openai.com": {
         "after": 18954852593,
-        "caught_up": false,
-        "last_poll": "2026-12-11T15:37:35Z"
+        "caught_up": true,
+        "last_poll": "2026-12-12T09:51:50Z"
       }
     }
   },
-  "updated_at": "2026-12-11T15:37:35Z",
+  "updated_at": "2026-12-12T09:51:50Z",
   "version": 2
 }
