@@ -1,1 +1,2 @@
+api.adslibrary.openai.com
 oaiusercontent.com
