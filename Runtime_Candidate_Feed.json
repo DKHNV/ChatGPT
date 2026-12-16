@@ -1,17 +1,17 @@
 {
   "candidates": [
     {
-      "active_cycles": 7496,
+      "active_cycles": 7522,
       "candidate_id": "5988d6e201b40941d6937be342ea6887fb7d8e76a8942019d7b68cb05d2c7e0d",
       "current_presence": true,
-      "current_routing_status": "expired",
+      "current_routing_status": "active",
       "first_observed": "2026-08-29T13:14:38Z",
       "hostname": "ab.chatgpt.com",
       "id_version": 1,
-      "last_external_at": "2026-12-15T17:01:42Z",
-      "last_observed": "2026-12-15T17:02:48Z",
-      "observation_count": 13041,
-      "presence_cycles": 29855,
+      "last_external_at": "2026-12-16T09:56:02Z",
+      "last_observed": "2026-12-16T09:58:28Z",
+      "observation_count": 13071,
+      "presence_cycles": 29926,
       "reactivation_count": 14,
       "seen_dates": [
         "2026-08-29",
@@ -122,7 +122,8 @@
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "state": "observed",
       "suffix": "chatgpt.com"
@@ -228,18 +229,18 @@
       "suffix": "oaistatic.com"
     },
     {
-      "active_cycles": 60,
+      "active_cycles": 65,
       "candidate_id": "6396db2e756d74a9fc5cf963c2d76982afd19acc48f7f5549dc616b0ce689974",
-      "current_presence": false,
-      "current_routing_status": "absent",
+      "current_presence": true,
+      "current_routing_status": "expired",
       "first_observed": "2026-09-08T06:43:02Z",
       "hostname": "auth.openai.com",
       "id_version": 1,
-      "last_external_at": "2026-12-07T17:05:55Z",
-      "last_observed": "2026-12-07T17:06:08Z",
-      "observation_count": 19,
-      "presence_cycles": 6305,
-      "reactivation_count": 11,
+      "last_external_at": "2026-12-16T07:39:19Z",
+      "last_observed": "2026-12-16T07:40:58Z",
+      "observation_count": 20,
+      "presence_cycles": 6333,
+      "reactivation_count": 12,
       "seen_dates": [
         "2026-09-08",
         "2026-09-10",
@@ -252,7 +253,8 @@
         "2026-11-07",
         "2026-11-17",
         "2026-11-27",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-16"
       ],
       "state": "observed",
       "suffix": "openai.com"
@@ -296,18 +298,18 @@
       "suffix": "oaistatic.com"
     },
     {
-      "active_cycles": 28,
+      "active_cycles": 30,
       "candidate_id": "0195f67eaef2445a3cd2ec6a068d2934f4379961b0058b4502eb3e56a04c1806",
-      "current_presence": false,
-      "current_routing_status": "absent",
+      "current_presence": true,
+      "current_routing_status": "expired",
       "first_observed": "2026-08-29T19:00:15Z",
       "hostname": "cdn.openai.com",
       "id_version": 1,
-      "last_external_at": "2026-11-05T14:32:14Z",
-      "last_observed": "2026-11-05T14:35:13Z",
-      "observation_count": 167,
-      "presence_cycles": 17273,
-      "reactivation_count": 28,
+      "last_external_at": "2026-12-16T08:14:35Z",
+      "last_observed": "2026-12-16T08:16:38Z",
+      "observation_count": 172,
+      "presence_cycles": 17301,
+      "reactivation_count": 29,
       "seen_dates": [
         "2026-08-29",
         "2026-09-01",
@@ -344,23 +346,24 @@
         "2026-10-31",
         "2026-11-03",
         "2026-11-04",
-        "2026-11-05"
+        "2026-11-05",
+        "2026-12-16"
       ],
       "state": "observed",
       "suffix": "openai.com"
     },
     {
-      "active_cycles": 223,
+      "active_cycles": 228,
       "candidate_id": "d840668652832f0693dcc6aab8c225a71274e265d2b04a3bb7258aee74ea6608",
       "current_presence": true,
       "current_routing_status": "expired",
       "first_observed": "2026-08-30T12:40:08Z",
       "hostname": "cdn.platform.openai.com",
       "id_version": 1,
-      "last_external_at": "2026-12-14T05:58:33Z",
-      "last_observed": "2026-12-14T06:01:47Z",
-      "observation_count": 73,
-      "presence_cycles": 22011,
+      "last_external_at": "2026-12-16T07:39:21Z",
+      "last_observed": "2026-12-16T07:40:58Z",
+      "observation_count": 74,
+      "presence_cycles": 22082,
       "reactivation_count": 39,
       "seen_dates": [
         "2026-08-30",
@@ -408,23 +411,24 @@
         "2026-12-07",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-16"
       ],
       "state": "observed",
       "suffix": "openai.com"
     },
     {
-      "active_cycles": 268,
+      "active_cycles": 273,
       "candidate_id": "0809d7548870f731c2b21917ee67996aa4362798263bb8b3398661523894b54f",
       "current_presence": true,
       "current_routing_status": "expired",
       "first_observed": "2026-08-29T13:14:38Z",
       "hostname": "chat.openai.com",
       "id_version": 1,
-      "last_external_at": "2026-12-13T18:40:01Z",
-      "last_observed": "2026-12-13T18:42:28Z",
-      "observation_count": 104,
-      "presence_cycles": 29720,
+      "last_external_at": "2026-12-16T07:39:57Z",
+      "last_observed": "2026-12-16T07:40:58Z",
+      "observation_count": 105,
+      "presence_cycles": 29791,
       "reactivation_count": 18,
       "seen_dates": [
         "2026-08-29",
@@ -483,23 +487,24 @@
         "2026-12-07",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-16"
       ],
       "state": "observed",
       "suffix": "openai.com"
     },
     {
-      "active_cycles": 585,
+      "active_cycles": 589,
       "candidate_id": "5f64ab7ba98c878f6d47593386c1139631c64d232be87dd64438fc6b44fa3a78",
       "current_presence": true,
-      "current_routing_status": "expired",
+      "current_routing_status": "active",
       "first_observed": "2026-09-30T04:55:10Z",
       "hostname": "codex-cloud-backend.chatgpt.com",
       "id_version": 1,
-      "last_external_at": "2026-12-15T16:55:09Z",
-      "last_observed": "2026-12-15T16:57:48Z",
-      "observation_count": 914,
-      "presence_cycles": 16297,
+      "last_external_at": "2026-12-16T09:58:05Z",
+      "last_observed": "2026-12-16T09:58:28Z",
+      "observation_count": 919,
+      "presence_cycles": 16368,
       "reactivation_count": 6,
       "seen_dates": [
         "2026-09-30",
@@ -558,23 +563,24 @@
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "state": "observed",
       "suffix": "chatgpt.com"
     },
     {
-      "active_cycles": 584,
+      "active_cycles": 587,
       "candidate_id": "393b7cb96c26dbe69ccf097ca3d21cb99da1fbac44984d8ae82012628aca2f30",
       "current_presence": true,
-      "current_routing_status": "expired",
+      "current_routing_status": "active",
       "first_observed": "2026-09-30T12:24:04Z",
       "hostname": "codex-cloud-environments.chatgpt.com",
       "id_version": 1,
-      "last_external_at": "2026-12-15T13:58:40Z",
-      "last_observed": "2026-12-15T14:03:40Z",
-      "observation_count": 1093,
-      "presence_cycles": 20714,
+      "last_external_at": "2026-12-16T09:58:10Z",
+      "last_observed": "2026-12-16T09:58:28Z",
+      "observation_count": 1096,
+      "presence_cycles": 20785,
       "reactivation_count": 10,
       "seen_dates": [
         "2026-09-30",
@@ -653,7 +659,8 @@
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "state": "observed",
       "suffix": "chatgpt.com"
@@ -699,17 +706,17 @@
       "suffix": "openai.com"
     },
     {
-      "active_cycles": 103,
+      "active_cycles": 104,
       "candidate_id": "f85b8941dfa93fd5cfa3f036debeef2996dc90e74f773ce9b60bd92aa1c934bd",
       "current_presence": true,
       "current_routing_status": "expired",
       "first_observed": "2026-09-01T09:35:29Z",
       "hostname": "files.openai.com",
       "id_version": 1,
-      "last_external_at": "2026-12-13T16:33:27Z",
-      "last_observed": "2026-12-13T16:34:58Z",
-      "observation_count": 33,
-      "presence_cycles": 8741,
+      "last_external_at": "2026-12-16T06:58:07Z",
+      "last_observed": "2026-12-16T07:00:18Z",
+      "observation_count": 34,
+      "presence_cycles": 8812,
       "reactivation_count": 16,
       "seen_dates": [
         "2026-09-01",
@@ -729,24 +736,25 @@
         "2026-11-13",
         "2026-11-24",
         "2026-11-27",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-16"
       ],
       "state": "observed",
       "suffix": "openai.com"
     },
     {
-      "active_cycles": 56,
+      "active_cycles": 61,
       "candidate_id": "c6cf6fa6870d4591b85fab089de3395b550dcb3a86f685252ec9701701acbd63",
-      "current_presence": false,
-      "current_routing_status": "absent",
+      "current_presence": true,
+      "current_routing_status": "expired",
       "first_observed": "2026-08-30T12:40:08Z",
       "hostname": "help-center-cdn.oaistatic.com",
       "id_version": 1,
-      "last_external_at": "2026-11-01T22:40:22Z",
-      "last_observed": "2026-11-01T23:11:22Z",
-      "observation_count": 23,
-      "presence_cycles": 5093,
-      "reactivation_count": 9,
+      "last_external_at": "2026-12-16T07:39:21Z",
+      "last_observed": "2026-12-16T07:40:58Z",
+      "observation_count": 24,
+      "presence_cycles": 5121,
+      "reactivation_count": 10,
       "seen_dates": [
         "2026-08-30",
         "2026-09-01",
@@ -757,24 +765,25 @@
         "2026-09-27",
         "2026-10-11",
         "2026-10-18",
-        "2026-11-01"
+        "2026-11-01",
+        "2026-12-16"
       ],
       "state": "observed",
       "suffix": "oaistatic.com"
     },
     {
-      "active_cycles": 92,
+      "active_cycles": 97,
       "candidate_id": "a95485a2f0617371e215691552d46a58a60582aea11210d42b83d8108fd39834",
-      "current_presence": false,
-      "current_routing_status": "absent",
+      "current_presence": true,
+      "current_routing_status": "expired",
       "first_observed": "2026-08-30T12:40:08Z",
       "hostname": "help.openai.com",
       "id_version": 1,
-      "last_external_at": "2026-12-07T06:05:09Z",
-      "last_observed": "2026-12-07T06:07:36Z",
-      "observation_count": 26,
-      "presence_cycles": 7462,
-      "reactivation_count": 16,
+      "last_external_at": "2026-12-16T07:39:15Z",
+      "last_observed": "2026-12-16T09:43:28Z",
+      "observation_count": 28,
+      "presence_cycles": 7490,
+      "reactivation_count": 17,
       "seen_dates": [
         "2026-08-30",
         "2026-09-01",
@@ -792,7 +801,8 @@
         "2026-10-24",
         "2026-11-01",
         "2026-11-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-16"
       ],
       "state": "observed",
       "suffix": "openai.com"
@@ -808,7 +818,7 @@
       "last_external_at": "2026-12-14T13:06:52Z",
       "last_observed": "2026-12-14T14:11:03Z",
       "observation_count": 103,
-      "presence_cycles": 11855,
+      "presence_cycles": 11926,
       "reactivation_count": 24,
       "seen_dates": [
         "2026-09-26",
@@ -874,17 +884,17 @@
       "suffix": "chatgpt.com"
     },
     {
-      "active_cycles": 2918,
+      "active_cycles": 2935,
       "candidate_id": "3ec2876b8dc06d9394609e3ec32cdfdb024a6817a4d84af287ad9ac20271420e",
       "current_presence": true,
-      "current_routing_status": "expired",
+      "current_routing_status": "active",
       "first_observed": "2026-08-29T13:14:38Z",
       "hostname": "persistent.oaistatic.com",
       "id_version": 1,
-      "last_external_at": "2026-12-15T17:06:44Z",
-      "last_observed": "2026-12-15T17:13:08Z",
-      "observation_count": 6839,
-      "presence_cycles": 29707,
+      "last_external_at": "2026-12-16T09:58:07Z",
+      "last_observed": "2026-12-16T09:58:28Z",
+      "observation_count": 6860,
+      "presence_cycles": 29778,
       "reactivation_count": 20,
       "seen_dates": [
         "2026-08-29",
@@ -995,7 +1005,8 @@
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "state": "observed",
       "suffix": "oaistatic.com"
@@ -1061,17 +1072,36 @@
       "suffix": "openai.com"
     },
     {
-      "active_cycles": 3486,
-      "candidate_id": "23d3247a3f0d61918bd82b18b6abc43b312eef25be12b15bf91584b50004161d",
+      "active_cycles": 15,
+      "candidate_id": "5d6bd9793366cd8bcd4502d9741dc47333819db1c26c8e3f01a4b3cedaaf48d3",
       "current_presence": true,
       "current_routing_status": "expired",
+      "first_observed": "2026-12-16T07:40:58Z",
+      "hostname": "status.openai.com",
+      "id_version": 1,
+      "last_external_at": "2026-12-16T08:52:49Z",
+      "last_observed": "2026-12-16T08:57:28Z",
+      "observation_count": 6,
+      "presence_cycles": 28,
+      "reactivation_count": 0,
+      "seen_dates": [
+        "2026-12-16"
+      ],
+      "state": "observed",
+      "suffix": "openai.com"
+    },
+    {
+      "active_cycles": 3496,
+      "candidate_id": "23d3247a3f0d61918bd82b18b6abc43b312eef25be12b15bf91584b50004161d",
+      "current_presence": true,
+      "current_routing_status": "active",
       "first_observed": "2026-08-29T13:14:38Z",
       "hostname": "ws.chatgpt.com",
       "id_version": 1,
-      "last_external_at": "2026-12-15T17:06:40Z",
-      "last_observed": "2026-12-15T17:07:58Z",
-      "observation_count": 6787,
-      "presence_cycles": 29839,
+      "last_external_at": "2026-12-16T09:58:08Z",
+      "last_observed": "2026-12-16T09:58:28Z",
+      "observation_count": 6801,
+      "presence_cycles": 29910,
       "reactivation_count": 15,
       "seen_dates": [
         "2026-08-29",
@@ -1182,14 +1212,15 @@
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "state": "observed",
       "suffix": "chatgpt.com"
     }
   ],
-  "content_hash": "614d950abe81b64afd2391cb8de20ae692109fd9af8ff4aed55d5a3148525793",
-  "generated_at": "2026-12-16T03:56:40Z",
+  "content_hash": "f9aab7f92f6c66f9466e4a8441455877aeb29632211702cbf69755a88263848b",
+  "generated_at": "2026-12-16T09:58:28Z",
   "hash_algorithm": "sha256",
   "history_scope": "since_analytics_start",
   "observer_id": "76e41c45-c36a-471f-9aa1-7db362959514",
