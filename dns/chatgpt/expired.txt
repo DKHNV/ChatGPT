@@ -1,3 +1,4 @@
+artifacts.juno.openai.com
 bbva-iat.mtls.presence.openai.com
 codex-portals.gateway.oci-0.api.openai.com
 csat.help.openai.com
@@ -16,3 +17,4 @@ staging.openai.com
 stat-867-canary.latest.oaistatsig.com
 stat-867-canary.prod.oaistatsig.com
 webhook-router.api.openai.com
+westus.privatelink.api.openai.com
