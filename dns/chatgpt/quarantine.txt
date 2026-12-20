@@ -2,7 +2,6 @@ at.openai.com
 eastus2.privatelink.api.openai.com
 fde.openai.com
 first-light.openai.com
-oai-gke-us-central1.api.oaistatsig.com
 oaiusercontent.com
 scim.openai.com
 sites.openai.com

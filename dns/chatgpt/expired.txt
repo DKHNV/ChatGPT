@@ -8,6 +8,7 @@ gringotts.openai.com
 jpm-prod.gringotts.openai.com
 microscope-azure-edge.openai.com
 microscope-azure.openai.com
+oai-gke-us-central1.api.oaistatsig.com
 preview.prism.openai.com
 production.openai.com
 scorpius.openai.com
