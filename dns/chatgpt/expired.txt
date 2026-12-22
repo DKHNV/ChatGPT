@@ -2,6 +2,7 @@ artifacts.juno.openai.com
 bbva-iat.mtls.presence.openai.com
 codex-portals.gateway.oci-0.api.openai.com
 csat.help.openai.com
+eastus2.privatelink.api.openai.com
 edge.chatgpt.com
 event.openai.com
 gringotts.openai.com
