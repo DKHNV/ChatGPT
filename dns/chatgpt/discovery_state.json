@@ -2,32 +2,32 @@
   "sources": {
     "certspotter": {
       "chatgpt.com": {
-        "after": 19192891082,
+        "after": 19201126405,
         "caught_up": false,
-        "last_poll": "2026-12-23T14:13:15Z"
+        "last_poll": "2026-12-23T23:24:47Z"
       },
       "oaistatic.com": {
         "after": 18970407838,
         "caught_up": true,
-        "last_poll": "2026-12-23T14:13:15Z"
+        "last_poll": "2026-12-23T23:24:47Z"
       },
       "oaistatsig.com": {
         "after": 19015419848,
         "caught_up": true,
-        "last_poll": "2026-12-23T14:13:15Z"
+        "last_poll": "2026-12-23T23:24:47Z"
       },
       "oaiusercontent.com": {
         "after": 19146707759,
         "caught_up": true,
-        "last_poll": "2026-12-23T14:13:15Z"
+        "last_poll": "2026-12-23T23:24:47Z"
       },
       "openai.com": {
-        "after": 19196405892,
+        "after": 19203575265,
         "caught_up": false,
-        "last_poll": "2026-12-23T14:13:15Z"
+        "last_poll": "2026-12-23T23:24:47Z"
       }
     }
   },
-  "updated_at": "2026-12-23T14:13:15Z",
+  "updated_at": "2026-12-23T23:24:47Z",
   "version": 2
 }
