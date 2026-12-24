@@ -3,31 +3,31 @@
     "certspotter": {
       "chatgpt.com": {
         "after": 19201126405,
-        "caught_up": false,
-        "last_poll": "2026-12-23T23:24:47Z"
+        "caught_up": true,
+        "last_poll": "2026-12-24T06:35:38Z"
       },
       "oaistatic.com": {
         "after": 18970407838,
         "caught_up": true,
-        "last_poll": "2026-12-23T23:24:47Z"
+        "last_poll": "2026-12-24T06:35:38Z"
       },
       "oaistatsig.com": {
         "after": 19015419848,
         "caught_up": true,
-        "last_poll": "2026-12-23T23:24:47Z"
+        "last_poll": "2026-12-24T06:35:38Z"
       },
       "oaiusercontent.com": {
         "after": 19146707759,
         "caught_up": true,
-        "last_poll": "2026-12-23T23:24:47Z"
+        "last_poll": "2026-12-24T06:35:38Z"
       },
       "openai.com": {
-        "after": 19203575265,
+        "after": 19209241248,
         "caught_up": false,
-        "last_poll": "2026-12-23T23:24:47Z"
+        "last_poll": "2026-12-24T06:35:38Z"
       }
     }
   },
-  "updated_at": "2026-12-23T23:24:47Z",
+  "updated_at": "2026-12-24T06:35:38Z",
   "version": 2
 }
