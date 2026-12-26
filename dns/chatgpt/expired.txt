@@ -1,6 +1,5 @@
 artifacts.juno.openai.com
 bbva-iat.mtls.presence.openai.com
-codex-portals.gateway.oci-0.api.openai.com
 csat.help.openai.com
 eastus2.privatelink.api.openai.com
 edge.chatgpt.com
@@ -12,6 +11,7 @@ microscope-azure.openai.com
 oai-gke-us-central1.api.oaistatsig.com
 preview.prism.openai.com
 production.openai.com
+scim.openai.com
 scorpius.openai.com
 southcentralus.privatelink.api.openai.com
 spaincentral.privatelink.api.openai.com

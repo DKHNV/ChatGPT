@@ -4,7 +4,6 @@ codex-portals.gateway.unified-215.api.openai.com
 fde.openai.com
 first-light.openai.com
 oaiusercontent.com
-scim.openai.com
 sites.openai.com
 up1.oaiusercontent.com
 up2.oaiusercontent.com
