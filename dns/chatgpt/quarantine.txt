@@ -1,4 +1,5 @@
 at.openai.com
+codex-portals.gateway.oci-0.api.openai.com
 codex-portals.gateway.unified-214.api.openai.com
 codex-portals.gateway.unified-215.api.openai.com
 fde.openai.com
